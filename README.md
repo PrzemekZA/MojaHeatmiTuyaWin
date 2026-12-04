@@ -1,1 +1,1 @@
-# MojaTuya
+# MojaHeatmiTuya
