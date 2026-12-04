@@ -1,6 +1,6 @@
-# MojaTuya
+# MojaHeatmiTuya
 
-MojaTuya is a Windows desktop application designed for local communication, monitoring, diagnostics, and configuration of Tuya-compatible devices.
+MojaHeatmiTuya is a Windows desktop application designed for local communication, monitoring, diagnostics, and configuration of Tuya-compatible devices.
 
 The main purpose of this project is to provide direct access to device data over the local network without relying on the Tuya Cloud API during normal operation.
 
